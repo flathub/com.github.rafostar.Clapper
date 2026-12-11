@@ -1,11 +1,11 @@
 {
     "app-id": "com.github.rafostar.Clapper",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "47",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "add-extensions": {
         "org.freedesktop.Platform.ffmpeg-full": {
-            "version": "24.08",
+            "version": "26.08",
             "directory": "lib/ffmpeg",
             "add-ld-path": ".",
             "no-autodownload": false,
@@ -32,25 +32,21 @@
         "--filesystem=xdg-run/gvfsd",
         "--own-name=org.mpris.MediaPlayer2.Clapper.*",
         "--talk-name=org.gtk.vfs.*",
-        "--env=GST_PLUGIN_SYSTEM_PATH=/app/lib/gstreamer-1.0",
         "--env=CLAPPER_ENHANCERS_PATH=/app/extensions/clapper/enhancers/plugins",
         "--env=PYTHONPATH=/app/extensions/clapper/enhancers/python/site-packages"
     ],
     "modules": [
         "lib/liba52.json",
         "lib/libmpeg2.json",
-        "lib/libdv.json",
         "lib/libdvdcss.json",
         "lib/libdvdread.json",
         "lib/libdvdnav.json",
         "lib/libass.json",
-        "lib/uchardet.json",
         "lib/libmicrodns.json",
         "lib/libpeas.json",
         "lib/graphviz.json",
         "lib/deno.json",
         "lib/python-modules.json",
-        "gstreamer-1.0/gstreamer.json",
         {
             "name": "clapper",
             "buildsystem": "meson",
@@ -126,7 +122,6 @@
         }
     ],
     "cleanup-commands": [
-        "mkdir -p /app/lib/ffmpeg",
-        "ln -s /lib/$FLATPAK_ARCH-linux-*/gstreamer-1.0/libgstpipewire.so /app/lib/gstreamer-1.0/"
+        "mkdir -p /app/lib/ffmpeg"
     ]
 }
