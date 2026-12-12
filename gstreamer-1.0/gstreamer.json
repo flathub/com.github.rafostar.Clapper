@@ -10,7 +10,6 @@
         "-Dbad=enabled",
         "-Dugly=enabled",
         "-Dlibav=enabled",
-        "-Dvaapi=enabled",
         "-Dsharp=disabled",
         "-Drs=disabled",
         "-Dpython=disabled",
@@ -67,8 +66,8 @@
         {
             "type": "git",
             "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer.git",
-            "tag": "1.24.11",
-            "commit": "c0491f96b58a19d637ce0314cf062deba013d455",
+            "tag": "1.28.10",
+            "commit": "fea5694389465beb0db27ded66e40c9be4e705bf",
             "disable-submodules": true
         },
         {
