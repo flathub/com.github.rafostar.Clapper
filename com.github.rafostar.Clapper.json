@@ -1,11 +1,11 @@
 {
     "app-id": "com.github.rafostar.Clapper",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "47",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "add-extensions": {
         "org.freedesktop.Platform.ffmpeg-full": {
-            "version": "24.08",
+            "version": "26.08",
             "directory": "lib/ffmpeg",
             "add-ld-path": ".",
             "no-autodownload": false,
@@ -39,12 +39,10 @@
     "modules": [
         "lib/liba52.json",
         "lib/libmpeg2.json",
-        "lib/libdv.json",
         "lib/libdvdcss.json",
         "lib/libdvdread.json",
         "lib/libdvdnav.json",
         "lib/libass.json",
-        "lib/uchardet.json",
         "lib/libmicrodns.json",
         "lib/libpeas.json",
         "lib/graphviz.json",
